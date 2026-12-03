@@ -1,0 +1,23 @@
+# Dependabot configuration - OCY1102 Parcial 3 TiendaSegura
+# Documenta la gestión automatizada de dependencias (criterio 20% del rubro)
+version: 2
+updates:
+  # Monitoreo de dependencias Python (Flask, requests, etc.)
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "daily"
+    labels:
+      - "dependabot"
+      - "security"
+    commit-message:
+      prefix: "deps"
+
+  # Monitoreo de dependencias de GitHub Actions (si se agregan workflows)
+  - package-ecosystem: "github-actions"
+    directory: "/.github"
+    schedule:
+      interval: "weekly"
+    labels:
+      - "dependabot"
+      - "ci-cd"
