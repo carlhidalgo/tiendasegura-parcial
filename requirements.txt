@@ -1,6 +1,6 @@
 # TiendaSegura - Dependencias OCY1102 Parcial 3
 # Versiones fijadas para reproducibilidad. Dependabot monitorea actualizaciones.
-Flask==2.3.3
+Flask==3.1.3
 Werkzeug==2.3.7
 requests==2.31.0
 prometheus-flask-exporter==0.23.1
